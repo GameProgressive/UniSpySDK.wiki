@@ -1,4 +1,4 @@
-### Theoricaly, RetroSpy SDK should be compatible with:
+Theoricaly, RetroSpy SDK should be compatible with:
 * Windows (both WinSocket and WinSocket 2)
 * MacOSX
 * Linux
