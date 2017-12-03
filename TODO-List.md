@@ -8,3 +8,4 @@
 * Create projects for Xbox, Xbox360, PS2 ProDG, PS3 ProDG, PSP ProDG
 * Fix HTTP processor with newer algorithm (RSA,EDCSA_AES,etc...) or add OpenSSL integration
 * Compile the Brigades SDK
+* Switch to CMake or similar
