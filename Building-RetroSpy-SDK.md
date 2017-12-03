@@ -1,5 +1,3 @@
-# Building RetroSpy SDK
-
 ## Windows
 Open SDK-VSXXXX.sln (Where XXXX is your Visual Studio version)
 
