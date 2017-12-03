@@ -9,3 +9,4 @@
 * Fix HTTP processor with newer algorithm (RSA,EDCSA_AES,etc...) or add OpenSSL integration
 * Compile the Brigades SDK
 * Switch to CMake or similar
+* Fix warnings
