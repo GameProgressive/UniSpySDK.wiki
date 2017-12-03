@@ -7,5 +7,5 @@ Open GameSpy.xcodeproj
 ## Linux
 `make -f makefile.linux`
 
-## Some edits
+## Changing Domain
 If you would like to change the domain that the SDK points (the default is `gamespy.com` define GSI_DOMAIN_NAME with your domain)
