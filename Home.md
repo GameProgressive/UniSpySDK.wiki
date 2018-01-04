@@ -1,7 +1,7 @@
-### Welcome toRetroSpy Software Development Kit wiki!
+### Welcome to RetroSpy Software Development Kit wiki!
 RetroSpy is a project that aim to create a working Server and SDK that will emulate the GameSpy service (like 2011-2012 service) in order to keep alive the old games that were affected by the GameSpy shutdown.
 
-WARNING: This project does not cover adding functionality to the SDK, any request that covers adding new function will be ignored.
+WARNING: This project does not cover adding functionality to the SDK, any PR or issue that covers adding new function will be removed or ignored.
 
 You can find the Original 2007 SDK [here](https://github.com/nitrocaster/GameSpy).
 
