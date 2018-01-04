@@ -1,5 +1,5 @@
 ### CRT Secure Warning Disable (Visual Studio > 2005)
-* We define _CRT_SECURE_NO_WARNINGS on Visual Studio project for disable the insecure deprecation of Microsoft. Perheaps it could be fixed into a separate library and/or some files into Common SDK (Some of the work is already done on my old repo [here](https://github.com/arves100/retrospy-sdk).
+* We define _CRT_SECURE_NO_WARNINGS on Visual Studio project for disable the insecure deprecation of Microsoft. Perheaps it could be fixed into a separate library and/or some files into Common SDK (A part of this work is already done on my old repo [here](https://github.com/arves100/retrospy-sdk)).
 
 ### Nintendo DS Build
 * If you try to build Nintendo DS apps, you will get > Missing NitroWifi.h
