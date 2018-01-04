@@ -2,7 +2,7 @@
 * We define _CRT_SECURE_NO_WARNINGS on Visual Studio project for disable the insecure deprecation of Microsoft. Perheaps it could be fixed into a separate library and/or some files into Common SDK (A part of this work is already done on my old repo [here](https://github.com/arves100/retrospy-sdk)).
 
 ### Nintendo DS Build
-* You must have NitroWifi (The Official Socketi implementation for Nintendo DS) in order to compile Nintendo DS builds. If you have this SDK, please contact any of the team members.
+* You must have NitroWifi (The Official Socket implementation for Nintendo DS) in order to compile Nintendo DS builds. If you have this SDK, please contact any of the team members.
 
 ### Nintendo Wii Execution
 * Nintendo Wii application builded with CW only works with NDEV unit, currently, HomeBrew Channel dosen't support NDEV application.
