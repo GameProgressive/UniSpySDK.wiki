@@ -1,11 +1,8 @@
 ## Windows
-Open SDK-VSXXXX.sln (Where XXXX is your Visual Studio version)
+Open SDK-VC.sln if you are using Visual Studio < 2010
+Open SDK-VCX.sln if you are using Visual Studio >= 2010
 
-## MacOSX
-Open GameSpy.xcodeproj
-
-## Linux
-`make -f makefile.linux`
+Once opened, aelect all the projects and change "Toolset" value info your need.
 
 ## Changing Domain
 If you would like to change the domain that the SDK points (the default is `gamespy.com` define GSI_DOMAIN_NAME with your domain)
