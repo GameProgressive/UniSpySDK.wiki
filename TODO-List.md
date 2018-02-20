@@ -11,3 +11,4 @@
 - [ ] Switch to CMake or any similar program
 - [ ] Fix warnings
 - [ ] Test all the builds
+- [ ] Fix Exploit repprted in gssdk
