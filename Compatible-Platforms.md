@@ -15,8 +15,8 @@ Theoricaly, RetroSpy SDK should be compatible with the following platforms:
 * Windows
 
 ### The SDK may fail to properly run on:
-* Nintendo Wii (See #5 for more information)
-* iPhone (See [this](https://github.com/GameProgressive/RetroSpySDK/wiki/Notes#iphone-execution) note for more information)
+* Nintendo Wii (See [#4](../issues/4) for more information)
+* iPhone (See [#2](../issues/2) for more information)
 
 ### The SDK could not be compiled on:
-* Nintendo DS (See [this](https://github.com/GameProgressive/RetroSpySDK/wiki/Notes#nintendo-ds-build) note for more information)
+* Nintendo DS (See [#5](../issues/5) for more information)
