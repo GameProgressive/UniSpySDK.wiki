@@ -14,6 +14,9 @@ Theoricaly, RetroSpy SDK should be compatible with the following platforms:
 ### The SDK have been successfully compiled and executed on:
 * Windows
 
+### The SDK may fail to compile on:
+* Any other platform (See [#6](../issues/6) for more information)
+
 ### The SDK may fail to properly run on:
 * Nintendo Wii (See [#4](../issues/4) for more information)
 * iPhone (See [#2](../issues/2) for more information)
