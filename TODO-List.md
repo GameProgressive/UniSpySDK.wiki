@@ -12,3 +12,4 @@
 - [ ] Fix warnings
 - [ ] Test all the builds
 - [ ] Fix Exploit repprted in gssdk
+- [ ] Migrate old GHTTP error processing into the new one (GHTTP_EXTENDEDLOG), an example of unupdated file: PT\ptMain.c is checking for -1 only while GHTTP_EXNTEDEDLOG SHOULD CHECK FOR ANY NUMBER LESSER THAN 0.
