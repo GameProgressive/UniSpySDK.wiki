@@ -1,3 +1,5 @@
+- [ ] Reconstruction the server structure!!!
+- [ ] Make a Retrospy emulator UML diagram before coding!!!
 - [ ] Add documentation like GameSpy OpenSDK
 - [ ] Add Header license like GameSpy OpenSDK
 - [ ] OpenSDK's Competition SDK have sciGetPlatformId for checking the current Platform (maybe it's used to allow Platform-specific servers).
