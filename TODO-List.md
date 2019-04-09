@@ -1,4 +1,4 @@
-- [ ] Reconstruct the server structure!!!__
+- [ ] Reconstruct the server structure!!!
 - [ ] Make a Retrospy emulator UML diagram before coding!!!
 - [ ] Add documentation like GameSpy OpenSDK
 - [ ] Add Header license like GameSpy OpenSDK
