@@ -1,8 +1,48 @@
-## Windows
-Open SDK-VC.sln if you are using Visual Studio < 2010
-Open SDK-VCX.sln if you are using Visual Studio >= 2010
+**NOTE:** We discourage the usage of Visual Studio, CodeWarrior and XCodeprojects. Please use CMake where possible.
 
-Once opened, aelect all the projects and change "Toolset" value info your need.
+## CMake (Windows, MacOSX, Linux)
+The project can be builded as a usual CMake project.
 
-## Changing Domain
-If you would like to change the domain that the SDK points (the default is `gamespy.com` define GSI_DOMAIN_NAME with your domain)
+### CMake options
+| Option name | Description | Default value |
+| ----------------------------------------- |
+| RS_BUILD_TESTS | Build the testes along with the SDK | OFF |
+| RS_FORCE_WINSOCK1 | Forces the usage of Windows Socket 1 even on Win32 apps (Windows only) | OFF |
+| RS_HTTPLOG | Enable HTTP SDK extended logging | OFF |
+| RS_OPENSSL | Use OpenSSL for providing SSL/TLS support under the HTTP SDK | ON |
+
+### Dependencies for MacOSX:
+- XCode
+- OpenSSL (brew update, brew install openssl, brew link openssl --force)
+- PThread
+
+### Dependencies for Linux:
+- C/C++ compiler (Gcc, CLang, ...)
+- PThread
+- OpenSSL
+- GNU Make
+
+### Dependencies for Windows:
+- Microsoft Visual Studio (Any version)
+- OpenSSL for Win32 (or Win64 if you are building a x64 binary)
+
+## Nintendo Wii (Revolution)
+**NOTE:** Only the official SDK is supported (RVL_SDK with CodeWarrior)
+
+Requirements:
+- CodeWarrior for Wii (activated version)
+- Revolution SDK
+- RevoEX SDK
+- Cygwin (Only for Windows)
+- GNU Make tool (On CygWin in can be installed by the cygwin setup program)
+
+Please set the following environment variables:
+`CWFOLDER_RVL`: point the root of your CodeWarrior for Wii path
+`REVOLUTION_SDK_ROOT`: point the root of the Revolution SDK path
+`REVOLUTION_EXT_ROOT`: point the root of the RevoEX SDK path
+
+Type the following command to build:
+`(mingw32-)make -f revolution.mak`
+
+### Make variables:
+`BUILD_TYPE`: Set it to "Debug" in order to build debug binaries
