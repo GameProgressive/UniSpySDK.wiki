@@ -5,7 +5,7 @@ The project can be builded as a usual CMake project.
 
 ### CMake options
 | Option name | Description | Default value |
-| ----------------------------------------- |
+| ----------- |-----------: | ------------: |
 | RS_BUILD_TESTS | Build the testes along with the SDK | OFF |
 | RS_FORCE_WINSOCK1 | Forces the usage of Windows Socket 1 even on Win32 apps (Windows only) | OFF |
 | RS_HTTPLOG | Enable HTTP SDK extended logging | OFF |
