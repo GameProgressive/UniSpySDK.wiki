@@ -39,9 +39,13 @@ Requirements:
 - GNU Make tool (On CygWin in can be installed by the cygwin setup program)
 
 Please set the following environment variables:
+
 `CWFOLDER_RVL`: point the root of your CodeWarrior for Wii path
+
 `REVOLUTION_SDK_ROOT`: point the root of the Revolution SDK path
+
 `REVOLUTION_EXT_ROOT`: point the root of the RevoEX SDK path
+
 
 Type the following command to build:
 `(mingw32-)make -f revolution.mak`
