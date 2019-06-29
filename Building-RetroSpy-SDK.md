@@ -1,4 +1,4 @@
-**NOTE:** We discourage the usage of Visual Studio, CodeWarrior and XCode projects. Please use CMake where possible.
+**NOTE:** We discourage using any other project with the exception of CMake. Visual Studio, Makefile, XCode projects will be dropped down as soon as direct replacements where found. See the issue page for more information.
 
 ## CMake (Windows, MacOSX, Linux)
 The project can be builded as a usual CMake project.
