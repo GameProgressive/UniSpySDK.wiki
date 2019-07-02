@@ -50,5 +50,30 @@ Please set the following environment variables:
 Type the following command to build:
 `(mingw32-)make -f revolution.mak`
 
-### Make variables:
+### Make variables:https://github.com/GameProgressive/RetroSpySDK
+`BUILD_TYPE`: Set it to "Debug" in order to build debug binaries
+
+## Nintendo DS (Nitro)
+**NOTE:** Only the official SDK is supported (RVL_SDK with CodeWarrior)
+
+Requirements:
+- CodeWarrior for Wii (activated version)
+- Revolution SDK
+- RevoEX SDK
+- Cygwin (Only for Windows)
+- GNU Make tool (On CygWin in can be installed by the cygwin setup program)
+
+Please set the following environment variables:
+
+`CWFOLDER_NITRO`: point the root of CodeWarrior for Wii path
+
+`REVOLUTION_SDK_ROOT`: point the root of Revolution SDK path
+
+`REVOLUTION_EXT_ROOT`: point the root of RevoEX SDK path
+
+
+Type the following command to build:
+`(mingw32-)make -f nitro.mak`
+
+### Make variables: https://github.com/GameProgressive/RetroSpySDK
 `BUILD_TYPE`: Set it to "Debug" in order to build debug binaries
