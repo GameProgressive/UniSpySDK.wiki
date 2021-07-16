@@ -1,4 +1,4 @@
-Theoricaly, RetroSpy SDK should be compatible with the following platforms:
+Theoricaly, the SDK should be compatible with the following platforms:
 * Windows (WinSock1 support might not work)
 * MacOSX
 * Linux
@@ -9,6 +9,8 @@ Theoricaly, RetroSpy SDK should be compatible with the following platforms:
 * Playstation 2
 * Playstation Portable
 * Xbox360
+
+'''NOTE:''' Console requires the official SDK, this is likely to be entirely dropped in newer version of the SDK.
 
 ### The SDK have been successfully compiled and executed on:
 * Windows
