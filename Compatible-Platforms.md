@@ -8,7 +8,6 @@ Theoricaly, RetroSpy SDK should be compatible with the following platforms:
 * Playstation 3
 * Playstation 2
 * Playstation Portable
-* Xbox
 * Xbox360
 
 ### The SDK have been successfully compiled and executed on:
